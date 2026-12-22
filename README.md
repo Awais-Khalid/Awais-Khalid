@@ -23,6 +23,8 @@ I am Awais Khalid, founder of iDesignMe and KitFizz. For six years I have design
 
 Evidence first. One screen, one question. Systems, not screens. Proof before promises — if a number cannot be verified, I say so plainly.
 
+I use AI tools daily for research, exploration, and production speed. Direction, taste, and final judgement stay human, and every screen is checked before it ships.
+
 ## Latest writing
 
 <!-- AUTO-UPDATED weekly by automation from approved articles. Do not edit by hand. -->
