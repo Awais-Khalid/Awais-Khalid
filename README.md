@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner-d.svg" alt="Awais Khalid, product designer for B2B SaaS and AI products. Make complex feel simple." width="100%"></p>
 
-I am Awais Khalid, founder of iDesignMe. For six years I have designed the screens complex products live or die on: dashboards, admin panels, and multi-role platforms where one confusing step costs real users.
+I am Awais Khalid, founder of iDesignMe and KitFizz. For six years I have designed the screens complex products live or die on: dashboards, admin panels, and multi-role platforms where one confusing step costs real users.
 
 **Start with a product UX audit.** Fixed $350, exact screens, exact fixes. Email [hello@idesignme.com](mailto:hello@idesignme.com) or message me on [LinkedIn](https://www.linkedin.com/in/awais-khalid85/).
 
@@ -31,3 +31,5 @@ Evidence first. One screen, one question. Systems, not screens. Proof before pro
 ## Contact
 
 Email [hello@idesignme.com](mailto:hello@idesignme.com) for the audit, or connect on [LinkedIn](https://www.linkedin.com/in/awais-khalid85/). Based in Lahore, Pakistan, working worldwide.
+
+Also on [LinkedIn](https://www.linkedin.com/in/awais-khalid85/), [Contra](https://contra.com/awais_khalid85), [Upwork](https://www.upwork.com/freelancers/~01482d1609b97139be), and [Toptal](https://www.toptal.com/designers/resume/awais-khalid).
